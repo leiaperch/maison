@@ -22,3 +22,7 @@ tools/n_*.jpg
 tools/v_*.jpg
 tools/sheet_*.jpg
 tools/s_*.jpg
+
+# Notes et réglages de travail, gardés sur le poste
+/HANDOFF.md
+/.claude/
